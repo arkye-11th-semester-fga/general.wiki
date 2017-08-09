@@ -26,4 +26,3 @@
 * Assado com Cebola e Pimenta do Reino + Batata Doce
 * Assado com Tomate e Molho Inglês + Batata Doce
 * Assado com Cebola e Molho Shoyo + Batata Doce
-* Assado com Queijo e Molho e Tomate
